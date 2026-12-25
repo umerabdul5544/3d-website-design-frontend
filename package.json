@@ -1,0 +1,22 @@
+{
+  "name": "corolla",
+  "private": true,
+  "version": "2.0.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 5600 --strictPort"
+  },
+  "dependencies": {
+    "@fontsource-variable/mona-sans": "^5.3.1",
+    "@fontsource-variable/saira": "^5.3.1",
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "vite": "^8.4.6"
+  }
+}

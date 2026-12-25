@@ -1,0 +1,12 @@
+node_modules
+dist
+.env
+.taste-skill
+
+# original copies of the photos; the site uses the ones in public/photos
+public/2.jpg
+public/2.jpg_e94e8017.jpg
+public/3.jpg
+public/images.jpg
+public/images (6).jpg
+public/images (7).jpg
