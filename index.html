@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Corolla, down to the last wheel nut</title>
+<meta name="description" content="Scroll and a Corolla comes apart in 3D: doors, a running engine, wheel nuts, brakes and springs. Choose a colour and book a test drive.">
+<meta name="theme-color" content="#08090b">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Corolla, down to the last wheel nut">
+<meta property="og:description" content="Scroll and a Corolla comes apart in 3D, from the doors to the pistons.">
+<meta property="og:image" content="./poster.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="./icon.svg" type="image/svg+xml">
+<link rel="manifest" href="./site.webmanifest">
+  <script type="module" crossorigin src="./assets/main-EWYNUKaj.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/three-C0oQk4gd.js">
+  <link rel="stylesheet" crossorigin href="./assets/style-B9DG3rmI.css">
+</head>
+<body>
+<a class="skip" href="#build">Skip the animation</a>
+<canvas id="stage" aria-hidden="true"></canvas>
+
+<header class="top">
+  <a class="mark" href="#top" aria-label="Corolla, back to the start"><svg viewBox="0 0 66 24" aria-hidden="true"><g class="m1"><path d="M43 9.5c6 .6 13 1.6 17 4 1.500 1 1.500 4 1 5.500h-4a5 5 0 0 0-9.600 0H43z"/></g><g class="m2"><path d="M33 3.500c4 .5 7 3 9.500 5.700V19H33z"/></g><g class="m3"><path d="M32 3.400c-4-.2-8 1.200-11.500 5.200l1.500 10.400h10z"/></g><g class="m4"><path d="M19.500 9.200 8 9.500C5.500 10 5 12 5 14v5h3.300a5 5 0 0 1 9.600 0H21z"/></g></svg></a>
+  <nav class="links" aria-label="Parts of the car"><i class="glide" aria-hidden="true"></i><a href="#doors" data-to="doors">Doors</a><a href="#engine" data-to="engine">Engine</a><a href="#wheels" data-to="wheels">Wheels</a><a href="#suspension" data-to="suspension">Suspension</a><a href="#cabin" data-to="cabin">Cabin</a><a href="#build" data-to="build">Colours</a></nav>
+  <div class="top-acts"><a class="btn small" href="#book">Book a test drive</a><button class="menu-open" type="button" aria-haspopup="dialog"><i></i><i></i><span class="vh">Menu</span></button></div>
+</header>
+
+<dialog id="menu" aria-label="Menu">
+  <button class="menu-close" type="button"><i></i><i></i><span class="vh">Close menu</span></button>
+  <nav aria-label="All sections"><a href="#doors">Doors</a><a href="#engine">Engine</a><a href="#wheels">Wheels</a><a href="#suspension">Suspension</a><a href="#cabin">Cabin</a><a href="#build">Colours</a><a href="#gallery">Gallery</a><a href="#story">History</a><a href="#sizes">Sizes</a><a href="#questions">Questions</a><a href="#book">Test drive</a></nav>
+</dialog>
+
+<main id="top">
+  <section class="beat first" id="hero" data-pose="hero" data-room="steel" data-word="COROLLA">
+    <div class="pad" aria-hidden="true"></div>
+    <div class="copy">
+      <div class="say"><h1 class="vh">Corolla</h1><p class="lead" data-split>Down to the last wheel nut.</p><p>Scroll, and it comes apart in your hands. Drag to look around it first.</p><div class="acts"><a class="btn" href="#doors">Take it apart</a><a class="btn ghost" href="#build">Choose a colour</a></div></div>
+      <dl class="specs"><div><dt>Length</dt><dd>4.62 m</dd></div><div><dt>Engine</dt><dd>1.8 litre</dd></div><div><dt>Driven wheels</dt><dd>Front</dd></div><div><dt>Seats</dt><dd>5</dd></div></dl>
+    </div>
+  </section>
+  <section class="beat " id="doors" data-pose="doors" data-room="oxblood" data-word="DOORS">
+    <div class="copy"><div class="say"><h2 data-split>Four doors, two hinges each</h2><p>Every door swings on two steel hinges and shuts on one latch. It looks simple from out here.</p></div><dl class="specs"><div><dt>Hinges</dt><dd>8</dd></div><div><dt>Latches</dt><dd>4</dd></div><div><dt>Side glass</dt><dd>Drops into the door</dd></div></dl></div>
+  </section>
+  <section class="beat long" id="door" data-pose="door" data-room="oxblood" data-nav="doors">
+    <div class="copy"><div class="say"><h2 data-split>Now look inside&nbsp;one</h2><p>The paint is only the first layer. Behind it are the glass, the motor that lifts it, a steel frame, a speaker and the trim you lean on.</p></div></div>
+  </section>
+  <section class="beat " id="engine" data-pose="bay" data-room="ember" data-word="ENGINE">
+    <div class="copy"><div class="say"><h2 data-split>The bonnet lifts and the engine follows</h2><p>It lies across the car, not along it, so more of the length is left for people.</p></div><dl class="specs"><div><dt>Layout</dt><dd>Across the car</dd></div><div><dt>Cylinders</dt><dd>4 in a line</dd></div><div><dt>Valves</dt><dd>16</dd></div><div><dt>Camshafts</dt><dd>2</dd></div></dl></div>
+  </section>
+  <section class="beat longer" id="pistons" data-pose="engine" data-room="ember" data-nav="engine">
+    <div class="copy"><div class="say"><h2 data-split>Four pistons, taking&nbsp;turns</h2><p>They fire in the order 1, 3, 4, 2, so one is always pushing. The crank below turns that push into rotation. Watch them move.</p></div><dl class="specs"><div><dt>Capacity</dt><dd>1,798 cc</dd></div><div><dt>Bore</dt><dd>80.5 mm</dd></div><div><dt>Stroke</dt><dd>88.3 mm</dd></div><div><dt>Firing order</dt><dd>1, 3, 4, 2</dd></div></dl></div>
+  </section>
+  <section class="beat longer" id="wheels" data-pose="wheel" data-room="petrol">
+    <div class="copy"><div class="say"><h2 data-split>Five nuts hold each&nbsp;wheel</h2><p>Undo them and the alloy comes away, then the tyre, then the brake. The red caliper squeezes two pads on to the spinning disc.</p></div><dl class="specs"><div><dt>Wheel nuts</dt><dd>5 on each wheel</dd></div><div><dt>Nut thread</dt><dd>M12 &times; 1.5</dd></div><div><dt>Tightened to</dt><dd>103 Nm</dd></div><div><dt>Tyre</dt><dd>205/55 R16</dd></div></dl></div>
+  </section>
+  <section class="beat longer" id="suspension" data-pose="spring" data-room="petrol">
+    <div class="copy"><div class="say"><h2 data-split>The spring carries, the damper&nbsp;calms</h2><p>The coil soaks up the bump. The damper inside it stops the car from bouncing afterwards. The lower arm keeps the wheel in line.</p></div><dl class="specs"><div><dt>Front</dt><dd>MacPherson strut</dd></div><div><dt>Rear</dt><dd>Torsion beam</dd></div><div><dt>Springs</dt><dd>One for each wheel</dd></div></dl></div>
+  </section>
+  <section class="beat " id="cabin" data-pose="cabin" data-room="tan" data-word="CABIN">
+    <div class="copy"><div class="say"><h2 data-split>Lift the shell, find five&nbsp;seats</h2><p>Roof, pillars and rear wings are one strong piece: a cage around the people inside.</p></div><dl class="specs"><div><dt>Seats</dt><dd>5</dd></div><div><dt>Front seats</dt><dd>Bolted at 4 corners</dd></div><div><dt>Rear bench</dt><dd>One piece</dd></div></dl></div>
+  </section>
+  <section class="beat longer" id="inside" data-pose="inside" data-room="tan" data-nav="cabin">
+    <div class="copy"><div class="say"><h2 data-split>Now sit behind the&nbsp;wheel</h2><p>Everything you touch while driving is within one arm's reach. Keep scrolling and the dashboard opens up, piece by piece.</p></div><dl class="specs"><div><dt>Driver sits</dt><dd>On the right</dd></div><div><dt>Trim</dt><dd>Black and beige</dd></div><div><dt>Gearbox</dt><dd>Automatic</dd></div></dl></div>
+  </section>
+  <section class="beat longer" id="dials" data-pose="dials" data-room="night" data-nav="cabin">
+    <div class="copy"><div class="say"><h2 data-split>Turn the key, wake the&nbsp;dials</h2><p>The lamps come on, both needles sweep to prove themselves, then the engine climbs all the way into the red.</p></div><dl class="specs"><div><dt>Rev counter</dt><dd>To 8,000 rpm</dd></div><div><dt>Red from</dt><dd>6,500 rpm</dd></div><div><dt>Speedometer</dt><dd>To 220 km/h</dd></div></dl></div>
+  </section>
+  <section class="beat long" id="apart-all" data-pose="apart" data-room="steel">
+    <div class="copy"><div class="say"><h2 data-split>Everything, in&nbsp;the&nbsp;air</h2><p>Bolts, brakes, glass and seats, all at once. Keep going and it builds itself again.</p></div></div>
+  </section>
+  <section class="beat longer" id="whole" data-pose="whole" data-room="steel" data-word="4.62 M">
+    <div class="copy"><div class="say"><h2 data-split>And back together</h2><p>Nose to tail, 4.62 metres. 2.70 of them are between the wheels.</p></div><dl class="specs"><div><dt>Width</dt><dd>1.775 m</dd></div><div><dt>Height</dt><dd>1.475 m</dd></div><div><dt>Wheelbase</dt><dd>2.70 m</dd></div></dl></div>
+  </section>
+  <section class="beat last" id="build" data-pose="yours" data-room="paint">
+    <div class="pad" aria-hidden="true"></div>
+    <div class="copy panel"><div class="say">
+      <h2 data-split>Make it yours</h2>
+      <fieldset><legend>Paint: <span id="paint-name" aria-live="polite">White</span></legend><div class="paints"></div></fieldset>
+      <fieldset class="views"><legend>Look at</legend><div><label><input type="radio" name="view" value="car" checked><span>Car</span></label><label><input type="radio" name="view" value="engine"><span>Engine</span></label><label><input type="radio" name="view" value="wheel"><span>Wheel</span></label><label><input type="radio" name="view" value="door"><span>Door</span></label></div></fieldset>
+      <label for="apart"><span>Take apart</span><output id="apart-out" for="apart">Whole</output></label>
+      <input id="apart" type="range" min="0" max="100" value="0">
+      <label for="turn"><span>Turn, or drag the picture</span></label>
+      <input id="turn" type="range" min="-180" max="180" value="0">
+      <a class="btn" href="#book">Test drive this one</a>
+    </div></div>
+  </section>
+
+  <div class="sheet">
+    <section id="gallery" class="gallery">
+      <div class="strip"><h2 class="wide">Seen up&nbsp;close</h2><div class="rail">
+        <figure class="photo"><img src="./photos/front.jpg" width="811" height="608" decoding="async" alt="White Corolla saloon seen from the front corner"><figcaption>White, from the front</figcaption></figure>
+        <figure class="tall"><img src="./photos/rear.jpg" width="388" height="515" decoding="async" alt="Rear of a Corolla parked in a showroom"><figcaption>The back, in a showroom</figcaption></figure>
+        <figure><img src="./stills/engine.webp" width="1200" height="750" decoding="async" alt="3D picture of the engine with its parts apart"><figcaption>The engine, opened up</figcaption></figure>
+        <figure class="low"><img src="./photos/cabin.jpg" width="632" height="316" decoding="async" alt="Dashboard and steering wheel of a Corolla"><figcaption>Beige and black inside</figcaption></figure>
+        <figure class="photo"><img src="./photos/side.jpg" width="811" height="608" decoding="async" alt="White Corolla saloon seen from the side"><figcaption>One clean line, end to end</figcaption></figure>
+        <figure><img src="./stills/wheel.webp" width="1200" height="750" decoding="async" alt="3D picture of a wheel with its parts apart"><figcaption>Alloy, tyre, disc, caliper</figcaption></figure>
+        <figure class="mid"><img src="./photos/altis.jpg" width="516" height="387" decoding="async" alt="White Corolla Altis X seen from the front corner"><figcaption>The Altis X</figcaption></figure>
+      </div></div>
+    </section>
+
+    <section id="story" class="story">
+      <h2 class="wide" data-in>A little crown, still&nbsp;worn</h2>
+      <p class="lead" data-in>Corolla is Latin for &ldquo;little crown&rdquo;. The name has been in use since the first car.</p>
+      <ol>
+        <li><b data-t="1966">1966</b><p>The first Corolla goes on sale in Japan, a small two-door saloon.</p></li>
+        <li><b data-t="1997">1997</b><p>It passes the Volkswagen Beetle as the best-selling car name in the world.</p></li>
+        <li><b data-t="2021">2021</b><p>Sales under the name reach 50 million.</p></li>
+      </ol>
+    </section>
+
+    <section id="sizes" class="sizes">
+      <div class="sizes-body">
+        <div><h2 class="wide" data-in>Will it&nbsp;fit?</h2><p data-in>Measure your garage before you visit. These are for the Altis X 1.8 sold in Pakistan and vary a little by country and year.</p></div>
+        <table data-in><caption class="vh">Corolla saloon dimensions</caption><tbody>
+          <tr><th scope="row">Length</th><td>4.62 m</td></tr><tr><th scope="row">Width, without mirrors</th><td>1.775 m</td></tr><tr><th scope="row">Height</th><td>1.475 m</td></tr><tr><th scope="row">Between the wheels</th><td>2.70 m</td></tr><tr><th scope="row">Seats</th><td>5</td></tr><tr><th scope="row">Driven wheels</th><td>Front</td></tr>
+        </tbody></table>
+      </div>
+    </section>
+
+    <section id="questions" class="faq">
+      <h2 class="wide" data-in>Fair questions</h2>
+      <div data-in>
+        <details name="faq"><summary>Is this an official Toyota site?</summary><p>No. It is an independent project and is not connected to Toyota.</p></details>
+        <details name="faq"><summary>Is the 3D car exact?</summary><p>The body is shaped from photographs of an Altis X and set to its real length, width, height and wheelbase, and the pistons and crank follow the real bore and stroke. Shapes are simplified, and the loose body bolts are drawn larger than life so you can see them. Do not use it as a repair guide.</p></details>
+        <details name="faq"><summary>Are these the real paint colours?</summary><p>They are close to common choices, but screens differ and ranges change by country. Look at the paint in daylight before you decide.</p></details>
+        <details name="faq"><summary>What should I bring to a test drive?</summary><p>Your driving licence. If you can, bring the people and the child seats that will travel with you.</p></details>
+      </div>
+    </section>
+
+    <section id="book" class="book">
+      <div class="book-head"><h2 class="wide">Now drive&nbsp;one</h2><p class="lead">Leave a name and a way to reach you. It takes under a minute.</p></div>
+      <form id="booking" novalidate>
+        <div class="field"><label for="b-name">Name</label><input id="b-name" name="name" autocomplete="name" required aria-describedby="b-name-error"><p id="b-name-error" class="error"></p></div>
+        <div class="field"><label for="b-contact">Phone or email</label><input id="b-contact" name="contact" required aria-describedby="b-contact-error"><p id="b-contact-error" class="error"></p></div>
+        <div class="field half"><label for="b-date">Day (optional)</label><input id="b-date" name="date" type="date" aria-describedby="b-date-error"><p id="b-date-error" class="error"></p></div>
+        <div class="field half"><label for="b-paint">Colour</label><select id="b-paint" name="paint"></select></div>
+        <button class="btn" type="submit">Request a test drive</button>
+        <p id="booking-status" role="status"></p>
+      </form>
+    </section>
+
+    <footer>
+      <nav aria-label="Footer"><a href="#top">Take it apart</a><a href="#build">Choose a colour</a><a href="#sizes">Sizes</a><a href="#questions">Questions</a></nav>
+      <p>An independent project, not affiliated with Toyota. Corolla is a trademark of Toyota Motor Corporation.</p>
+    </footer>
+  </div>
+</main>
+
+<p class="credit"><span>Developed by <b>Abdul Mueed</b></span></p>
+<div class="ring-ui"><button class="turn" type="button" data-d="-1" aria-label="Turn the car left"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.500 6 8.500 12l6 6"/></svg></button><button class="turn" type="button" data-d="1" aria-label="Turn the car right"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9.500 6 6 6-6 6"/></svg></button></div>
+<div class="tags" data-g="engine" data-w="0.3" aria-hidden="true"><b data-tag="e_coils" data-at="0,.42,.135" data-side="l" data-m><i></i><span>Ignition coils</span></b><b data-tag="e_shield" data-at="-.247,.25,.10" data-side="l"><i></i><span>Heat shield</span></b><b data-tag="e_camI" data-at="0,0,.20" data-side="l" data-m><i></i><span>Camshafts</span></b><b data-tag="e_exhaust" data-at="-.20,.10,0" data-side="l"><i></i><span>Exhaust</span></b><b data-tag="e_timing" data-at="-.02,.30,.255" data-side="l"><i></i><span>Front cover</span></b><b data-tag="e_pulley" data-at="0,0,.02" data-side="l" data-m><i></i><span>Belt drive</span></b><b data-tag="e_plugs" data-at="0,.33,-.135" data-side="r"><i></i><span>Spark plugs</span></b><b data-tag="e_rail" data-at=".137,.338,-.12" data-side="r" data-m><i></i><span>Fuel injectors</span></b><b data-tag="e_throttle" data-at=".225,.26,-.28" data-side="r"><i></i><span>Throttle</span></b><b data-tag="e_piston3" data-at=".03,.02,0" data-side="r" data-m><i></i><span>Pistons</span></b><b data-tag="e_gearbox" data-at=".09,.06,-.40" data-side="r"><i></i><span>Gearbox</span></b><b data-tag="e_alt" data-at=".26,.135,.216" data-side="r"><i></i><span>Alternator</span></b><b data-tag="e_sump" data-at=".10,-.12,-.12" data-side="r" data-m><i></i><span>Oil pan</span></b></div>
+<div class="tags" data-g="wheel" data-w="0.3" aria-hidden="true"><b data-tag="w_nut" data-at="0,0,.02" data-side="l" data-m><i></i><span>Wheel nuts</span></b><b data-tag="w_cap" data-at="0,.02,0" data-side="l"><i></i><span>Centre cap</span></b><b data-tag="w_rim" data-at="-.08,.17,.09" data-side="l" data-m><i></i><span>Alloy</span></b><b data-tag="w_tyre" data-at="0,.32,0" data-side="l" data-m><i></i><span>Tyre</span></b><b data-tag="c_caliper" data-at="-.13,.06,-.06" data-side="r" data-m><i></i><span>Caliper</span></b><b data-tag="c_pads" data-at="-.12,-.02,-.05" data-side="r"><i></i><span>Brake pads</span></b><b data-tag="c_disc" data-at=".02,-.12,-.05" data-side="r" data-m><i></i><span>Brake disc</span></b><b data-tag="c_hub" data-at=".05,.03,-.05" data-side="r"><i></i><span>Hub and studs</span></b></div>
+<div class="tags" data-g="spring" data-w="0.26" aria-hidden="true"><b data-tag="c_mount" data-at="0,.485,-.165" data-side="l" data-m><i></i><span>Top mount</span></b><b data-tag="c_spring" data-at=".03,.34,-.12" data-side="l" data-m><i></i><span>Spring</span></b><b data-tag="c_rod" data-at=".02,.40,-.165" data-side="r"><i></i><span>Bump stop</span></b><b data-tag="c_damper" data-at=".02,.22,-.165" data-side="r" data-m><i></i><span>Damper</span></b><b data-tag="c_knuckle" data-at="0,.0,-.11" data-side="l"><i></i><span>Hub carrier</span></b><b data-tag="c_shaft" data-at="0,0,-.45" data-side="r"><i></i><span>Drive shaft</span></b><b data-tag="c_arm" data-at=".10,-.115,-.34" data-side="r" data-m><i></i><span>Lower arm</span></b></div>
+<div class="tags" data-g="door" data-w="0.29" aria-hidden="true"><b data-tag="doorFL" data-at=".25,1.27,.66" data-side="l" data-m><i></i><span>Glass</span></b><b data-tag="d_seal" data-at="-.19,.80,.80" data-side="l"><i></i><span>Rubber seal</span></b><b data-tag="d_beam" data-at=".60,.527,.835" data-side="l" data-m><i></i><span>Impact beam</span></b><b data-tag="d_reg" data-at=".25,.62,.76" data-side="l" data-m><i></i><span>Window motor</span></b><b data-tag="d_latch" data-at="-.165,.72,.80" data-side="r"><i></i><span>Lock</span></b><b data-tag="d_inner" data-at="-.13,.80,.795" data-side="r" data-m><i></i><span>Steel frame</span></b><b data-tag="d_loom" data-at="-.155,.68,.79" data-side="r"><i></i><span>Wiring</span></b><b data-tag="d_speaker" data-at=".58,.44,.77" data-side="r" data-m><i></i><span>Speaker</span></b><b data-tag="d_card" data-at="-.05,.80,.74" data-side="r" data-m><i></i><span>Trim</span></b></div>
+<div class="tags" data-g="inside" data-w="0.33" aria-hidden="true"><b data-tag="i_mirror" data-at=".39,1.262,-.09" data-side="l" data-m><i></i><span>Rear-view mirror</span></b><b data-tag="i_top" data-at=".70,1.018,-.45" data-side="l"><i></i><span>Dashboard</span></b><b data-tag="i_vents" data-at=".60,.868,-.640" data-side="l"><i></i><span>Air vents</span></b><b data-tag="i_panel" data-at=".63,.86,-.45" data-side="l"><i></i><span>Beige panel</span></b><b data-tag="i_glove" data-at=".645,.66,-.45" data-side="l" data-m><i></i><span>Glovebox</span></b><b data-tag="i_doorL" data-at=".40,.80,-.745" data-side="l"><i></i><span>Door trim</span></b><b data-tag="i_shift" data-at=".31,.69,-.015" data-side="l" data-m><i></i><span>Gear lever</span></b><b data-tag="i_frame" data-at=".62,1.235,.60" data-side="r"><i></i><span>Windscreen pillar</span></b><b data-tag="i_gauge" data-at=".74,.985,.48" data-side="r" data-m><i></i><span>Dials</span></b><b data-tag="i_screen" data-at=".625,.85,.05" data-side="r" data-m><i></i><span>Touchscreen</span></b><b data-tag="i_wheel" data-at=".50,.99,.51" data-side="r" data-m><i></i><span>Steering wheel</span></b><b data-tag="i_bag" data-at=".42,.88,.40" data-side="r"><i></i><span>Driver's airbag</span></b><b data-tag="i_climate" data-at=".60,.7045,.02" data-side="r"><i></i><span>Climate knobs</span></b><b data-tag="i_brake" data-at=".22,.590,.074" data-side="r"><i></i><span>Handbrake</span></b><b data-tag="i_pedals" data-at=".86,.42,.48" data-side="r" data-m><i></i><span>Pedals</span></b></div>
+<div class="tags" data-g="all" data-w="0.36" aria-hidden="true"><b data-tag="hood" data-at="1.7,.93,0" data-side="r" data-m><i></i><span>Bonnet</span></b><b data-tag="e_whole" data-at="0,.40,0" data-side="r" data-m><i></i><span>Engine</span></b><b data-tag="bumperF" data-at="2.28,.52,.35" data-side="r"><i></i><span>Bumper</span></b><b data-tag="fenderR" data-at="1.6,.7,-.8" data-side="r"><i></i><span>Wing</span></b><b data-tag="shell" data-at="-1.95,1.10,.3" data-side="l" data-m><i></i><span>Shell</span></b><b data-tag="seatL" data-at="-.35,1.2,.37" data-side="l"><i></i><span>Front seat</span></b><b data-tag="doorRL" data-at="-.7,1.20,.70" data-side="l" data-m><i></i><span>Rear door</span></b><b data-tag="far_rim" data-at="0,.1,.1" data-side="l"><i></i><span>Wheel</span></b></div>
+<div class="dims" aria-hidden="true"><i data-dim data-a="-2.315,-.17,.9" data-b="2.315,-.17,.9"></i></div>
+<noscript><style>#stage,.tags,.dims,.ring-ui{display:none}</style></noscript>
+</body>
+</html>
